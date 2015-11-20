@@ -11,7 +11,7 @@ Perl reports location only at the granularity of a line number. Sometime you wou
      if (grep { $type eq $_ } qw(MSDOS DOS MSWin32 Epoc)) {  # ...
 
 In a debugger, there happen to be to distinct locations in the code that you might be stopped in. 
-The first place is before the grep starts at all. Here, dparse will show: 
+The first place is before the grep starts at all. Here, deparse will show: 
 
       grep { $type eq $_; } 'MSDOS', 'DOS', 'MSWin32', 'Epoc'
 
